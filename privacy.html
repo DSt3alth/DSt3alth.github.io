@@ -36,14 +36,14 @@ th{font-weight:600}
 <main>
 <p class="meta" style="margin:0 0 18px"><a href="./">AUREXIS Broadcast</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></p>
 <h1>AUREXIS Broadcast privacy policy</h1>
-<p class="meta">Effective 14 December 2026 · The <a href="terms.html">terms of use</a> are on their own page</p>
+<p class="meta">Effective 18 December 2026 · The <a href="terms.html">terms of use</a> are on their own page</p>
 
 <div class="summary">
 <strong>In short</strong>
 <ul>
 <li>AUREXIS Broadcast is a private tool that publishes videos and posts to its operator's own YouTube channel. It uses the <b>YouTube API Services</b>.</li>
 <li>It runs on its operator's own computer. What it reads from YouTube stays on that computer and goes back only to YouTube and Google.</li>
-<li>Nothing is sold, nothing is used for advertising, and no YouTube data is given to any AI service or used to train one.</li>
+<li>Nothing is sold, nothing is used for advertising, and no YouTube data is given to any outside AI service or used to train one. If the operator allows it, a language model that runs on the same computer sorts viewers' comments and drafts replies.</li>
 <li>You can withdraw its access at any time at <a href="https://security.google.com/settings/security/permissions">Google's security settings</a>.</li>
 </ul>
 </div>
@@ -53,7 +53,7 @@ th{font-weight:600}
 </nav>
 
 <h2 id="youtube">AUREXIS Broadcast uses the YouTube API Services</h2>
-<p>AUREXIS Broadcast (“the tool”) is the publishing part of AUREXIS, a personal assistant program. It connects to YouTube through the YouTube API Services, which Google provides, so that its operator can upload and schedule videos on their own channel and read how those videos perform.</p>
+<p>AUREXIS Broadcast (“the tool”) is the publishing part of AUREXIS, a personal assistant program. It connects to YouTube through the YouTube API Services, which Google provides, so that its operator can upload and schedule videos on their own channel, read how those videos perform, and read and answer the comments under them.</p>
 <p>The tool is used by its operator alone, for channels the operator owns or manages. It is not offered to the public, and no one else signs in to it.</p>
 <p>By using the tool you are agreeing to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> (https://www.youtube.com/t/terms). Google's handling of your information is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> (http://www.google.com/policies/privacy).</p>
 
@@ -65,11 +65,11 @@ th{font-weight:600}
 <tr><td>Basic profile and email address</td><td>Identifies which Google account connected the channel.</td></tr>
 <tr><td>View your YouTube account</td><td>Reads the channel's ID, name and picture to show which channel a post goes to.</td></tr>
 <tr><td>Manage your YouTube videos and upload videos</td><td>Uploads a video you have composed, with its title, description, tags, privacy setting and thumbnail, at the time you choose.</td></tr>
-<tr><td>Manage your YouTube account (including the partner permission)</td><td>Part of the same publishing permission set. The tool does not change channel settings, delete videos, or act on content you did not ask it to publish.</td></tr>
+<tr><td>Manage your YouTube account (including the partner permission)</td><td>Part of the same publishing permission set. The tool does not change channel settings, delete videos, or act on content you did not ask it to publish. If you allow it on the comments screen, it also reads the comments under your videos, and posts a reply when you press Send on that reply. It does not delete, hide or report comments.</td></tr>
 <tr><td>View YouTube Analytics reports</td><td>Reads views and other figures for your videos when you open the statistics screen.</td></tr>
 </tbody>
 </table>
-<p>The tool never publishes, changes or deletes anything on YouTube without your instruction for that specific post.</p>
+<p>The tool never publishes, changes or deletes anything on YouTube without your instruction for that specific post or reply.</p>
 
 <h2 id="store">What the tool keeps, and where</h2>
 <p>Everything the tool keeps is stored on its operator's own computer, in a database and file store that run on that computer and are not reachable from the internet. It keeps:</p>
@@ -77,6 +77,7 @@ th{font-weight:600}
 <li><b>Access tokens and refresh tokens</b> that Google issues when you connect a channel, with their expiry time.</li>
 <li><b>The channel record:</b> the channel ID, name, handle and a copy of its picture, and the basic profile Google returns at sign-in.</li>
 <li><b>Your posts:</b> the text, title, settings and video or image files you compose, the time they are due, and, once published, the link YouTube gives back.</li>
+<li><b>Notes on comments,</b> if you allow comments to be read: YouTube's ID of a comment thread, how it was sorted, the reply the tool drafted, and whether you have dealt with it. The text of comments and the names of the people who wrote them are not stored.</li>
 <li><b>Error notes</b> when a post fails, so you can see what went wrong.</li>
 </ul>
 <p>Video statistics and analytics are read from YouTube when you view them and are not kept as a separate copy.</p>
@@ -86,6 +87,7 @@ th{font-weight:600}
 <li>To publish the posts you compose, at the time you choose, to the channel you choose.</li>
 <li>To show you which channels are connected and the state of each post.</li>
 <li>To show you how your published videos are performing.</li>
+<li>To show you the comments under your videos, sort them, and draft replies for you to change, send or leave.</li>
 <li>To keep the connection working, by renewing the access token with Google when it expires.</li>
 </ul>
 <p>It is not used for advertising, profiling, or any purpose other than these.</p>
@@ -95,7 +97,8 @@ th{font-weight:600}
 <ul>
 <li>It is not sold, rented or traded.</li>
 <li>It is not shown to anyone except you.</li>
-<li>It is not sent to any artificial intelligence service, and it is not used to train any model.</li>
+<li>It is not sent to any outside artificial intelligence service, and it is not used to train any model. Comments are sorted, and replies drafted, by a language model that runs on the operator's own computer.</li>
+<li>A reply you send is posted on YouTube under your channel's name, where anyone can read it.</li>
 <li>The tool shows no advertising and lets no third party serve content or advertisements through it.</li>
 </ul>
 <p>The operator does not employ staff or contractors who can see this information.</p>
@@ -108,6 +111,7 @@ th{font-weight:600}
 <li><b>Tokens</b> are kept while the channel stays connected, and only for the access you granted.</li>
 <li><b>The channel's name and picture</b> are read again from YouTube once a day while the tool runs, so what is kept is never more than a day or two old. The same daily check confirms that Google still honours the permission you gave.</li>
 <li><b>Video statistics</b> are read when you view them and are not kept.</li>
+<li><b>Comments</b> are read when you open the comments screen or ask about them, held in memory for ten minutes, and not stored. The notes on a thread are deleted 30 days after the tool last saw it on YouTube, or at once when you stop the reading of comments or close the channel in the tool.</li>
 <li><b>Your own posts</b> are kept until you delete them.</li>
 <li>If Google no longer honours the permission, the channel is marked to be connected again. If it is not connected again, it is closed in the tool, which deletes the information read under that permission, within 30 days.</li>
 </ul>
@@ -131,7 +135,7 @@ th{font-weight:600}
 </ul>
 
 <h2 id="children">Children</h2>
-<p>The tool is not directed at children and is not used by them. It does not knowingly collect information from anyone under 13.</p>
+<p>The tool is not directed at children and is not used by them. It does not knowingly collect information from anyone under 13, and it stores neither the text of comments nor the names of those who write them.</p>
 
 <h2 id="changes">Changes to this policy</h2>
 <p>If the tool's use of your information changes, this page is updated with a new effective date, and you are asked to accept the new policy before the tool continues.</p>
